@@ -1,0 +1,283 @@
+{
+ "id": "w250",
+ "repo": "ryojunyoshinjinshiki",
+ "repository": "https://github.com/boku-kai/ryojunyoshinjinshiki",
+ "title": "呂純陽真人祠記",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853300",
+   "title": "呂純陽真人祠記",
+   "year": 1880,
+   "source": "https://dl.ndl.go.jp/pid/853300",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853300/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853300/images/001.jpg",
+     "thumb": "ndl/853300/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000001",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      214,
+      151,
+      1954,
+      3066
+     ]
+    },
+    {
+     "file": "ndl/853300/images/002.jpg",
+     "thumb": "ndl/853300/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000002",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      211,
+      156,
+      1959,
+      3059
+     ]
+    },
+    {
+     "file": "ndl/853300/images/003.jpg",
+     "thumb": "ndl/853300/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000003",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      204,
+      135,
+      1952,
+      3064
+     ]
+    },
+    {
+     "file": "ndl/853300/images/004.jpg",
+     "thumb": "ndl/853300/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000004",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      190,
+      118,
+      1964,
+      3066
+     ]
+    },
+    {
+     "file": "ndl/853300/images/005.jpg",
+     "thumb": "ndl/853300/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000005",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      211,
+      153,
+      1964,
+      3068
+     ]
+    },
+    {
+     "file": "ndl/853300/images/006.jpg",
+     "thumb": "ndl/853300/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000006",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      218,
+      153,
+      1957,
+      3073
+     ]
+    },
+    {
+     "file": "ndl/853300/images/007.jpg",
+     "thumb": "ndl/853300/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000007",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      220,
+      153,
+      1971,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/853300/images/008.jpg",
+     "thumb": "ndl/853300/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000008",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      207,
+      151,
+      1966,
+      3043
+     ]
+    },
+    {
+     "file": "ndl/853300/images/009.jpg",
+     "thumb": "ndl/853300/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000009",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      195,
+      116,
+      1957,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/853300/images/010.jpg",
+     "thumb": "ndl/853300/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000010",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      220,
+      151,
+      1964,
+      3043
+     ]
+    },
+    {
+     "file": "ndl/853300/images/011.jpg",
+     "thumb": "ndl/853300/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000011",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      227,
+      146,
+      1950,
+      3045
+     ]
+    },
+    {
+     "file": "ndl/853300/images/012.jpg",
+     "thumb": "ndl/853300/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000012",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      232,
+      149,
+      1936,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/853300/images/013.jpg",
+     "thumb": "ndl/853300/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000013",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      176,
+      114,
+      1975,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/853300/images/014.jpg",
+     "thumb": "ndl/853300/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000014",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      200,
+      151,
+      1968,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/853300/images/015.jpg",
+     "thumb": "ndl/853300/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000015",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      176,
+      116,
+      1964,
+      3036
+     ]
+    },
+    {
+     "file": "ndl/853300/images/016.jpg",
+     "thumb": "ndl/853300/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000016",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      202,
+      149,
+      1984,
+      3036
+     ]
+    },
+    {
+     "file": "ndl/853300/images/017.jpg",
+     "thumb": "ndl/853300/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/853300/R0000017",
+     "width": 2321,
+     "height": 3315,
+     "rect": [
+      211,
+      135,
+      1947,
+      3036
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 496,
+  "books": [
+   {
+    "book": "呂純陽真人祠記 (1880 年の複製)",
+    "year": "1880",
+    "source": "https://dl.ndl.go.jp/pid/853300",
+    "holder": "国立国会図書館",
+    "count": 496,
+    "scripts": {
+     "行書": 496
+    }
+   }
+  ]
+ }
+}
